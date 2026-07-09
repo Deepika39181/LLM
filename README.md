@@ -62,9 +62,6 @@ cd backend
 npm install
 npm run dev
 
-## API Base URL
-
-https://llm-5fxm.onrender.com/api
 
 
 ## 🌐 Live Application
