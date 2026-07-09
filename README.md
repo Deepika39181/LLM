@@ -62,18 +62,18 @@ cd backend
 npm install
 npm run dev
 
-## Environment Variables
+## API Base URL
 
-Create a .env file and add:
+https://llm-5fxm.onrender.com/api
 
-PORT=
-DATABASE_URL=
-JWT_SECRET=
 
-## Deployment
+## 🌐 Live Application
 
-- Frontend → Vercel
-- Backend → Render
+- **Frontend (Vercel):** https://llm-two-virid.vercel.app
+- **Backend (Render):** https://llm-5fxm.onrender.com
+
+
+
 
 # 🎥 Live Demo
 
