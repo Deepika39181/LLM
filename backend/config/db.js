@@ -34,7 +34,9 @@ const connectDB = async () => {
   }
 
   try {
-    await mongoose.connect(process.env.MONGO_URI)
+    await mongoose.connect(process.env.MONGO_URI, {
+  serverSelectionTimeoutMS: 10000,
+})
     setState({ isConnected: true, readyState: mongoose.connection.readyState, lastError: null })
     console.log(`MongoDB connected: ${mongoose.connection.host}`)
     return mongoose.connection
